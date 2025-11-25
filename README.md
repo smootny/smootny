@@ -9,8 +9,7 @@
 
 <p >I'm an indie front-end developer trying to solve my daily problems with projects I build.</p>
 
-<p align="left">I've spent the last year and a
-half diving into Angular, and a year getting to know Vue.js but beyond that lately I'm having fun with React Native. 
+<p align="left">I’ve spent the last few years building web and mobile apps from Vue 2 to Angular — and now I’m focused on React Native.
 All my coding projects are built from the ground up, from planning and designing all the way to solving my real-life problems.
 
 -----------------------------
