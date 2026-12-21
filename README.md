@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://smootny.github.io/blaze-sebastian/"><img src="https://img.shields.io/badge/Portfolio-2F5BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sebastian-b%C5%82a%C5%BCejewski/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/blazejewski_dev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://smootny.github.io/blaze-sebastian/assets/files/sebastian_blazejewski.pdf"><img src="https://img.shields.io/badge/Download_CV-18181B?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download CV" /></a>
+  <a href="https://smootny.github.io/blaze-sebastian/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-portfolio.png" height="40" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sebastian-b%C5%82a%C5%BCejewski/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-linkedin.png" height="40" alt="LinkedIn" /></a>
+  <a href="https://x.com/blazejewski_dev"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-x.png" height="40" alt="X" /></a>
+  <a href="https://smootny.github.io/blaze-sebastian/assets/files/sebastian_blazejewski.pdf"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-cv.png" height="40" alt="Download CV" /></a>
 </p>
 
 ### Hi, I'm Sebastian 👋
@@ -21,39 +21,26 @@ React Native developer from Wrocław with 5+ years of building web and mobile ap
 
 After hours I build small apps that solve my own problems and take them all the way to the App Store.
 
-> Most of my commercial work lives in private GitLab repos, so this profile shows only my side projects.
+<sub>Most of my commercial work lives in private GitLab repos, so this profile shows only my side projects.</sub>
 
 ### 📱 Shipped to the App Store
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://smootny.github.io/blaze-sebastian/assets/icons/training-tools.png" width="64" align="left" alt="Training Tools icon" />
-      <b>Training Tools</b><br/>
-      <sub>Water, notes, diet & progress</sub>
-      <br clear="left"/>
-      <p>Time your sets, track water and calories, compare progress photos and save personal bests. Rewritten from Angular/Ionic to native React Native.</p>
-      <a href="https://apps.apple.com/app/id6754339713"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
-      <a href="https://github.com/smootny/TrainingTools"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://smootny.github.io/blaze-sebastian/assets/icons/who-pays.png" width="64" align="left" alt="Who Pays?! icon" />
-      <b>Who Pays?!</b><br/>
-      <sub>A fun decision-making game</sub>
-      <br clear="left"/>
-      <p>The bill comes, nobody moves. Everyone puts a finger on the screen and the app picks who pays. Expo, multi-touch and Lottie.</p>
-      <a href="https://smootny.github.io/blaze-sebastian/#projects"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
-      <a href="https://github.com/smootny/WhoPays"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://apps.apple.com/app/id6754339713"><img src="https://smootny.github.io/blaze-sebastian/assets/github/c-tt.png" width="49%" alt="Training Tools on the App Store" /></a>
+  <a href="https://smootny.github.io/blaze-sebastian/#projects"><img src="https://smootny.github.io/blaze-sebastian/assets/github/c-wp.png" width="49%" alt="Who Pays?! on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/smootny/TrainingTools"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-tt-code.png" height="36" alt="Training Tools code" /></a>
+  <a href="https://github.com/smootny/WhoPays"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-wp-code.png" height="36" alt="Who Pays?! code" /></a>
+</p>
 
 ### 🛠 Tech stack
 
 <p>
   <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React Native" alt="React Native" />&nbsp;
-  <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" />&nbsp;
-  <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" />&nbsp;
+  <img width="34" src="https://smootny.github.io/blaze-sebastian/assets/github/ts.png" title="TypeScript" alt="TypeScript" />&nbsp;
+  <img width="34" src="https://smootny.github.io/blaze-sebastian/assets/github/js.png" title="JavaScript" alt="JavaScript" />&nbsp;
   <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" title="Redux" alt="Redux" />&nbsp;
   <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnavigation/reactnavigation-original.svg" title="React Navigation" alt="React Navigation" />&nbsp;
   <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" title="Angular" alt="Angular" />&nbsp;
