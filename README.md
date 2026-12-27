@@ -1,7 +1,8 @@
 <a href="https://smootny.github.io/blaze-sebastian/">
   <img src="https://smootny.github.io/blaze-sebastian/assets/github/banner.png" alt="Sebastian Błażejewski, React Native Developer" width="100%" />
 </a>
-
+<p align="center" padding="40">
+</p>
 <p align="center">
   <a href="https://smootny.github.io/blaze-sebastian/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-portfolio.png" height="40" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sebastian-b%C5%82a%C5%BCejewski/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-linkedin.png" height="40" alt="LinkedIn" /></a>
