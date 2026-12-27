@@ -3,12 +3,6 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=React%20Native%20Developer;5%2B%20years%20of%20web%20%26%20mobile;Building%20mobile%20banking%20features;Shipping%20my%20own%20iOS%20apps&font=Fira%20Code&center=true&width=480&height=45&color=2F5BFF&vCenter=true&pause=1200&size=22" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://smootny.github.io/blaze-sebastian/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-portfolio.png" height="40" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sebastian-b%C5%82a%C5%BCejewski/"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-linkedin.png" height="40" alt="LinkedIn" /></a>
   <a href="https://x.com/blazejewski_dev"><img src="https://smootny.github.io/blaze-sebastian/assets/github/p-x.png" height="40" alt="X" /></a>
